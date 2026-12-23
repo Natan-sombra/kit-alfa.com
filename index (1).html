@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALFA | Loja online + conteúdo para prestador de serviço</title>
+<meta name="description" content="Kit ALFA: loja online profissional no celular com pedido no WhatsApp e conteúdo pronto pra postar. Promoção com 50% de desconto até 30 de janeiro.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--k:#000;--k2:#0e0e0e;--y:#FFC400;--w:#fff;--g:#b9b9b9;--r:#D90000;--r2:#a30000}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--k);color:var(--w);font-family:'Montserrat',system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+#gold{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:.01em}
+.hl{font-family:'Montserrat',sans-serif;font-weight:800}
+.top{padding:22px 0 0;text-align:center}
+.brand{font-family:'Anton',sans-serif;font-size:30px;letter-spacing:.32em;color:var(--y);padding-left:.32em}
+.brand small{display:block;font-family:'Montserrat',sans-serif;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--g);margin-top:2px}
+.hero{padding:44px 0 56px;text-align:center}
+.hero h1{font-size:clamp(40px,12.5vw,68px)}
+.hero h1 span{color:var(--y)}
+.sub{margin:20px auto 30px;max-width:30em;color:#e6e6e6;font-size:17px}
+.btn{display:block;width:100%;max-width:440px;margin:0 auto;background:var(--y);color:#000;text-decoration:none;font-family:'Montserrat',sans-serif;font-weight:800;font-size:18px;text-align:center;padding:20px 18px;border-radius:6px;box-shadow:0 0 0 1px #000,0 10px 30px rgba(255,196,0,.28);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #000,0 14px 36px rgba(255,196,0,.4)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.on-red{background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.note{margin-top:12px;font-size:13px;color:var(--g)}
+section{padding:58px 0;border-top:1px solid #1d1d1d}
+section h2{font-size:clamp(30px,8.5vw,44px);margin-bottom:22px}
+section h2 em{font-style:normal;color:var(--y)}
+p+p{margin-top:14px}
+.pains{list-style:none;margin:26px 0}
+.pains li{padding:16px 0 16px 20px;border-left:3px solid var(--y);margin-bottom:12px;background:linear-gradient(90deg,rgba(255,196,0,.07),transparent)}
+.pains b{font-family:'Montserrat',sans-serif;font-weight:800;color:var(--y)}
+.keep{padding:18px;border:1px solid #2a2a2a;border-radius:6px;color:#e6e6e6}
+.kit{display:grid;gap:14px;margin:26px 0}
+.card{background:var(--k2);border:1px solid #262626;border-top:3px solid var(--y);border-radius:6px;padding:22px}
+.card h3{font-family:'Montserrat',sans-serif;font-weight:800;font-size:19px;margin-bottom:8px;color:var(--y)}
+.card ul{list-style:none}
+.card li{padding:5px 0 5px 22px;position:relative;color:#ddd}
+.card li::before{content:"";position:absolute;left:2px;top:14px;width:9px;height:9px;background:var(--y);border-radius:50%}
+.proof{background:var(--k2);border:1px solid #262626;border-radius:6px;padding:22px;margin-top:8px}
+.proof p{color:#ddd}
+.offer{background:linear-gradient(160deg,var(--r),var(--r2));border-radius:10px;padding:30px 22px;text-align:center;box-shadow:0 0 0 2px #fff inset,0 20px 60px rgba(217,0,0,.35)}
+.offer h2{color:#fff;margin-bottom:6px}
+.offer h2 em{color:#fff}
+.offer .lead{color:#ffe9e9;margin-bottom:22px}
+.math{background:rgba(0,0,0,.28);border-radius:8px;padding:18px;margin:0 0 20px;text-align:left}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-family:'Montserrat',sans-serif;font-weight:800;border-bottom:1px dashed rgba(255,255,255,.35)}
+.row:last-child{border:0}
+.row.sum{font-size:18px}
+.row.off{color:#fff}
+.final{margin:6px 0 4px;font-family:'Anton',sans-serif;font-size:clamp(56px,19vw,92px);line-height:1;color:#fff}
+.final small{display:block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:14px;letter-spacing:.04em;margin-bottom:4px}
+.more{font-family:'Montserrat',sans-serif;font-weight:800;margin-bottom:20px}
+.timer{background:#000;border-radius:8px;padding:14px;margin:0 0 22px;font-family:'Montserrat',sans-serif;font-weight:800}
+.timer strong{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:44px;color:var(--y);line-height:1.1}
+.close{text-align:center}
+.close h2{font-size:clamp(32px,9.5vw,50px)}
+footer{padding:34px 0 46px;text-align:center;color:#777;font-size:13px;border-top:1px solid #1d1d1d}
+footer b{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.3em;color:var(--y);font-size:18px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="gold" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="brand">ALFA<small>de Natan Gomes</small></div>
+</header>
+
+<main>
+  <!-- ATENÇÃO -->
+  <div class="hero wrap">
+    <h1>Prestador bom sem vitrine <span>perde orçamento todo dia.</span></h1>
+    <p class="sub">Loja online no celular + conteúdo pronto pra postar. Seu serviço aparece, o cliente pede e o pedido cai direto no seu WhatsApp.</p>
+    <a class="btn wa" href="https://wa.me/5562995745971?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20kit%20ALFA%20loja%20%2B%20conte%C3%BAdo%20por%20R%24%20427" rel="noopener">Quero aproveitar a promoção</a>
+    <p class="note">Atendimento direto pelo WhatsApp</p>
+  </div>
+
+  <!-- INTERESSE -->
+  <section>
+    <div class="wrap">
+      <h2>Seu cliente procura no celular. <em>E não te acha.</em></h2>
+      <p>Ele pesquisa, não encontra nada seu que passe confiança e chama o concorrente. Você nem fica sabendo que perdeu.</p>
+      <ul class="pains">
+        <li><b>Agenda vazia.</b> O serviço é bom, mas quem não te vê não te chama.</li>
+        <li><b>Loja invisível.</b> Sem vitrine organizada, ninguém vê o que você faz nem como pedir.</li>
+        <li><b>Orçamento sumindo no WhatsApp bagunçado.</b> Pedido solto no meio de conversa vira venda perdida.</li>
+      </ul>
+      <p class="keep">Seu jeito de atender e fechar serviço funciona. A gente não mexe nisso. A gente só coloca uma vitrine na frente pra mais gente chegar até você.</p>
+    </div>
+  </section>
+
+  <!-- DESEJO -->
+  <section>
+    <div class="wrap">
+      <h2>O que você leva <em>no kit</em></h2>
+      <div class="kit">
+        <div class="card">
+          <h3>Loja online profissional</h3>
+          <ul>
+            <li>Feita pra abrir rápido no celular</li>
+            <li>Seus serviços e produtos organizados</li>
+            <li>Pedido cai no seu WhatsApp com mensagem personalizada</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Conteúdo pronto pra postar</h3>
+          <ul>
+            <li>Artes profissionais com a sua marca</li>
+            <li>Criativo em vídeo pra chamar atenção</li>
+            <li>Você posta e a vitrine começa a trabalhar</li>
+          </ul>
+        </div>
+      </div>
+      <div class="proof">
+        <h3 class="hl" style="color:var(--y);margin-bottom:8px">Prova sem enrolação</h3>
+        <p>A ALFA já tem cliente pagante fechado. E antes mesmo da nossa conversa, a gente monta uma loja de prova pra você ver funcionando, sem depender de promessa.</p>
+        <p style="color:var(--g);font-size:14px">Não prometemos resultado garantido. Prometemos uma vitrine profissional no ar pra você ter chance de ser escolhido.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section>
+    <div class="wrap">
+      <div class="offer">
+        <h2>Leva mais, <em>paga menos</em></h2>
+        <p class="lead">Loja + conteúdo juntos, com 50% de desconto de verdade.</p>
+        <div class="math" aria-label="Conta da oferta">
+          <div class="row"><span>Loja online</span><span>R$ 357</span></div>
+          <div class="row"><span>Conteúdo</span><span>R$ 497</span></div>
+          <div class="row sum"><span>Separados</span><span>R$ 854</span></div>
+          <div class="row off"><span>Desconto do kit</span><span>50%</span></div>
+        </div>
+        <div class="final"><small>Kit completo por</small>R$ 427</div>
+        <p class="more">Dois serviços. Metade do preço.</p>
+        <div class="timer" id="timer">
+          <span id="tl">Válido até 30 de janeiro</span>
+          <strong id="dias">--</strong>
+          <span id="hms" style="display:block;margin-top:2px;font-size:16px;color:#fff"></span>
+        </div>
+        <a class="btn on-red wa" href="https://wa.me/5562995745971?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20kit%20ALFA%20loja%20%2B%20conte%C3%BAdo%20por%20R%24%20427" rel="noopener">Quero aproveitar a promoção</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AÇÃO -->
+  <section class="close">
+    <div class="wrap">
+      <h2>Vitrine no ar. <em>Orçamento no WhatsApp.</em></h2>
+      <p style="margin:0 auto 28px;max-width:28em">Chama agora, garante o kit com desconto e deixa de entregar cliente pro concorrente.</p>
+      <a class="btn wa" href="https://wa.me/5562995745971?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20kit%20ALFA%20loja%20%2B%20conte%C3%BAdo%20por%20R%24%20427" rel="noopener">Quero aproveitar a promoção</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b>ALFA</b>
+  <p style="margin-top:6px">Estratégia, comunicação, vendas e crescimento.<br>Natan Gomes</p>
+</footer>
+
+<script>
+(function(){
+  /* Contagem real até 30/01/2027 23:59:59, horário de Brasília (mesmo prazo pra todo visitante) */
+  var fim=new Date('2027-01-30T23:59:59-03:00').getTime();
+  var el=document.getElementById('dias'),hms=document.getElementById('hms'),tl=document.getElementById('tl');
+  function p(n){return n<10?'0'+n:n}
+  function tick(){
+    var diff=fim-Date.now();
+    if(diff<=0){tl.textContent='Promoção encerrada';el.textContent='Chame no WhatsApp';hms.textContent='';clearInterval(t);return}
+    var d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+    el.textContent=d>1?'Faltam '+d+' dias':(d===1?'Falta 1 dia':'Último dia');
+    hms.textContent=p(h)+'h '+p(m)+'min '+p(s)+'s';
+  }
+  var t=setInterval(tick,1000);tick();
+})();
+(function(){
+  /* Partículas douradas discretas */
+  var c=document.getElementById('gold');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var x=c.getContext('2d'),w,h,p=[],n=window.innerWidth<600?28:46,dpr=Math.min(devicePixelRatio||1,2);
+  function rs(){w=innerWidth;h=innerHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  rs();addEventListener('resize',rs);
+  for(var i=0;i<n;i++)p.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+.4,v:Math.random()*.25+.08,a:Math.random()*.5+.15,s:Math.random()*Math.PI*2});
+  function f(){
+    x.clearRect(0,0,w,h);
+    for(var i=0;i<n;i++){var q=p[i];q.y-=q.v;q.s+=.01;q.x+=Math.sin(q.s)*.2;
+      if(q.y<-5){q.y=h+5;q.x=Math.random()*w}
+      x.beginPath();x.arc(q.x,q.y,q.r,0,6.283);x.fillStyle='rgba(255,196,0,'+q.a+')';x.fill()}
+    requestAnimationFrame(f)}
+  f();
+})();
+</script>
+</body>
+</html>
